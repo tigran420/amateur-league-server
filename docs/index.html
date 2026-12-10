@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amateur League API — Документация</title>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css">
+
+    <style>
+        body {
+            margin: 0;
+            background: #fafafa;
+        }
+
+        .header {
+            padding: 20px;
+            background: #202b3c;
+            color: white;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0 0 8px;
+        }
+
+        .header p {
+            margin: 0;
+            color: #d1d5db;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Amateur League API</h1>
+        <p>Документация API любительской футбольной лиги</p>
+    </div>
+
+    <div id="swagger-ui"></div>
+
+    <script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+
+    <script>
+        window.onload = function () {
+            SwaggerUIBundle({
+                url: "./openapi.json",
+                dom_id: "#swagger-ui",
+                deepLinking: true,
+                displayRequestDuration: true,
+                presets: [
+                    SwaggerUIBundle.presets.apis
+                ],
+                layout: "BaseLayout"
+            });
+        };
+    </script>
+
+</body>
+</html>
